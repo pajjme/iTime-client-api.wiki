@@ -6,7 +6,7 @@ Front end expects in return: piechart data (as per Andreas), two boolean values 
 {
  piechart:
  {
-  labels: ["SV","EN"],
+  labels: ["Schoolwork","Netflix and chill"],
   data: [300,50]
  },
  last: true,
